@@ -1,4 +1,4 @@
-FROM docker.io/1dev/agent@sha256:d4e1037cf3251e10fda4160e6b8bbb9f22dc1c8296e854bbaf4fb3889028ac44
+FROM docker.io/1dev/agent@sha256:a21342ab2be92f588002c7bda8b4c88b912a58f7ce43e4ae93f5b4284f253082
 
 USER root
 ENV DEBIAN_FRONTEND=noninteractive
